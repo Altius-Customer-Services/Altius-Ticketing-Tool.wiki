@@ -1,11 +1,10 @@
 How to Create a Ticket – Quick Guide
 Step-by-Step Instructions
 1. Log In to the System
-    • Open your browser and go to the Altius Support portal.
-    • Enter your email and password.
+    • Open your browser and go to the [Altius Support Portal](ticket.altius.cc).
+    • Enter your email and password or click on Sign in with Google.
     • Click Sign In.
-<img width="920" height="180" alt="image" src="https://github.com/user-attachments/assets/7574d743-08dd-45cf-9bc9-e15bf0847262" />
-
+<img width="575" height="676" alt="image" src="https://github.com/user-attachments/assets/2f5d33bb-e1eb-4c75-8304-f96ff49990ed" />
 
 2. Go to "Create Ticket"
     • From the left sidebar, click Create Ticket.
