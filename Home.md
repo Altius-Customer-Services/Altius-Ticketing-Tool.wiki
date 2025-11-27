@@ -5,18 +5,7 @@
 <h2>🎯 Key Features</h2>
 <ul>
 <li>
-<p>Automatic ticket creation from emails</p>
-</li>
-<li>
-<p>Issue Types mapped based on group email IDs</p>
-</li>
-<li>
-<p>Location‑based auto‑assignment (e.g., Mumbai Dialer issues)</p>
-</li>
-<li>
-<p>PWA-enabled web application</p>
-</li>
-<li>
+
 <p>Can be installed on desktop &amp; mobile</p>
 </li>
 <li>
