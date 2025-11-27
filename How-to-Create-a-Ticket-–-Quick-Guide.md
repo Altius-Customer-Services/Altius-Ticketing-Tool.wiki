@@ -4,6 +4,7 @@ Step-by-Step Instructions
     • Open your browser and go to the Altius Support portal.
     • Enter your email and password.
     • Click Sign In.
+<img width="1920" height="930" alt="Screenshot from 2025-11-27 13-33-57" src="https://github.com/user-attachments/assets/c8577a80-7dc6-4bb1-a9a1-81883f6d35e6" />
 
 2. Go to "Create Ticket"
     • From the left sidebar, click Create Ticket.
