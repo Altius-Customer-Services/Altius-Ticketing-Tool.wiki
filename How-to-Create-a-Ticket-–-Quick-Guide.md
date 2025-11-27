@@ -9,6 +9,7 @@ Step-by-Step Instructions
 2. Go to "Create Ticket"
     • From the left sidebar, click Create Ticket.
     • The ticket creation form will open.
+<img width="626" height="849" alt="image" src="https://github.com/user-attachments/assets/f8d08203-b0de-40d8-b55b-4cd234e1e0f6" />
 
 3. Select Issue Type
     • Click the Issue Type dropdown.
@@ -18,6 +19,7 @@ Examples:
     • Cannot access CRM → CRM/Leadhub
     • Website not loading → Website Issue
     • Headset not working → Headset Issues
+<img width="384" height="346" alt="image" src="https://github.com/user-attachments/assets/83ebf8ff-48bd-4d15-b259-aeb0abb645eb" />
 
 4. Choose Issue Category
 After selecting the issue type, the Issue Category dropdown becomes active.
@@ -30,13 +32,17 @@ Examples (CRM):
     • Login Problems
     • Data Sync Issues
     • Performance Issues
+<img width="383" height="429" alt="image" src="https://github.com/user-attachments/assets/b7c87440-ea55-486c-91a7-130466312faf" />
 
 5. Select Your Location
     • Choose your office location from the dropdown.
 Examples:
     • Mumbai Office
-    • Bangalore Office
-    • Delhi Office
+    • Nagpur Office
+    • Dubai Office
+<img width="769" height="224" alt="image" src="https://github.com/user-attachments/assets/b02ddb1c-8546-49c2-81f2-1f50a6983cd0" />
+
+
 This ensures your ticket is routed to the correct team.
 
 6. Enter Ticket Title
