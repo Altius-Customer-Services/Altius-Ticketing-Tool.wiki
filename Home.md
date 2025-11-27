@@ -5,7 +5,18 @@
 <h2>🎯 Key Features</h2>
 <ul>
 <li>
-
+<p>Automatic ticket creation from emails</p>
+</li>
+<li>
+<p>Issue Types mapped based on group email IDs</p>
+</li>
+<li>
+<p>Location‑based auto‑assignment (e.g., Mumbai Dialer issues)</p>
+</li>
+<li>
+<p>PWA-enabled web application</p>
+</li>
+<li>
 <p>Can be installed on desktop &amp; mobile</p>
 </li>
 <li>
@@ -13,45 +24,6 @@
 </li>
 <li>
 <p>Centralized support communication</p>
-</li>
-</ul>
-<hr>
-<h2>📧 Group Email-to-Issue Mapping</h2>
-<h3><strong>1. CRM / Leadhub Issues</strong></h3>
-<ul>
-<li>
-<p><strong>Group Email ID:</strong> <code inline="">crm@altius.cc</code></p>
-</li>
-<li>
-<p><strong>Behavior:</strong> When a mail is sent to <code inline="">techsupport@altius.cc</code> from this group ID, a ticket is created under:</p>
-<ul>
-<li>
-<p><strong>Issue Type:</strong> CRM/Leadhub Issue</p>
-</li>
-<li>
-<p><strong>Issue Category:</strong> First available category</p>
-</li>
-</ul>
-</li>
-</ul>
-<h3><strong>2. Dialer / Telephony Issues (Mumbai)</strong></h3>
-<ul>
-<li>
-<p><strong>Group Email ID:</strong> <code inline="">mumdialer@altius.cc</code></p>
-</li>
-<li>
-<p><strong>Behavior:</strong> When an email is sent through this group:</p>
-<ul>
-<li>
-<p><strong>Issue Type:</strong> Dialer/Telephony Issues</p>
-</li>
-<li>
-<p><strong>Issue Category:</strong> First available category</p>
-</li>
-<li>
-<p><strong>Location:</strong> Mumbai</p>
-</li>
-</ul>
 </li>
 </ul>
 <hr>
@@ -167,3 +139,6 @@ Version | Date | Changes
 -- | -- | --
 1.0 | 27 Nov 2025 | Initial documentation created
 
+
+<hr>
+<p>If you want this wiki broken into multiple GitHub wiki pages (Home, Installation, Email Routing, etc.), I can generate each page separately.</p></body></html>
