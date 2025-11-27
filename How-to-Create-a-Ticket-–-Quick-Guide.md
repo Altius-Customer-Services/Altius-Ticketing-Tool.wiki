@@ -4,7 +4,7 @@ Step-by-Step Instructions
     • Open your browser and go to the Altius Support portal.
     • Enter your email and password.
     • Click Sign In.
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/7574d743-08dd-45cf-9bc9-e15bf0847262" />
+<img width="920" height="180" alt="image" src="https://github.com/user-attachments/assets/7574d743-08dd-45cf-9bc9-e15bf0847262" />
 
 
 2. Go to "Create Ticket"
