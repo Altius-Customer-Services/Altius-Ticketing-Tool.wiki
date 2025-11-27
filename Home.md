@@ -110,7 +110,7 @@
 <p><strong>Subject:</strong> Altius Ticketing System – Access + App Installation</p>
 <p><strong>Dear Team,</strong></p>
 <p>The new <strong>Altius Ticketing System</strong> is now live. You can access it anytime using the link below:</p>
-<p>➡️ <em>[Insert Ticketing URL]</em></p>
+<p>➡️ <em>ticket.altius.cc</em></p>
 <p>This system is also available as a <strong>PWA (Progressive Web App)</strong>, which means you can install it on your <strong>desktop, laptop, or mobile phone</strong> for fast and easy access.</p>
 <p>We’ve included a quick guide on installing the app depending on your device.</p>
 <p>If you face any issues, please reach out to the tech support team.</p>
