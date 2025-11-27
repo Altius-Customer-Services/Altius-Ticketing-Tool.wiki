@@ -1,4 +1,4 @@
-<html><head></head><body><h1>Altius Ticketing System – Documentation (GitHub Wiki Style)</h1>
+<html><head></head><body><h1>Altius Ticketing System – Documentation </h1>
 <h2>Overview</h2>
 <p>The <strong>Altius Ticketing System</strong> is an internal support and issue‑tracking platform designed to streamline communication, automate ticket creation, and organize issue types across departments. It supports email‑to‑ticket conversion, group mailbox routing, and is available as a <strong>Progressive Web App (PWA)</strong> for desktop and mobile installation.</p>
 <hr>
