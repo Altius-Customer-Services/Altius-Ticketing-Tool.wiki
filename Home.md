@@ -140,5 +140,3 @@ Version | Date | Changes
 1.0 | 27 Nov 2025 | Initial documentation created
 
 
-<hr>
-<p>If you want this wiki broken into multiple GitHub wiki pages (Home, Installation, Email Routing, etc.), I can generate each page separately.</p></body></html>
