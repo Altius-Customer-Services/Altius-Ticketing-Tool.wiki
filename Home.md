@@ -4,9 +4,7 @@
 <hr>
 <h2>🎯 Key Features</h2>
 <ul>
-<li>
-<p>Automatic ticket creation from emails</p>
-</li>
+
 <li>
 <p>Issue Types mapped based on group email IDs</p>
 </li>
